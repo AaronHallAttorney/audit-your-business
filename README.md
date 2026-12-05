@@ -33,7 +33,7 @@ The more it can read, the more it can check. The report's **Information I Could 
 
 **Codex:** copy `skills/audit-your-business` into `~/.agents/skills/`.
 
-**Any other agent:** open this folder in your agent and ask it to follow `AGENTS.md`.
+**Any other agent:** open this folder in your agent and ask it to follow `skills/audit-your-business/SKILL.md`.
 
 ## Run It
 
