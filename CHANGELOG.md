@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 (2026-12-14)
+
+- README: describes where to find the plugin instead of listing setup steps, for the plugin directory review.
+
 ## 1.0.2 (2026-12-14)
 
 - README: plain-language setup steps in place of command lines, for the plugin directory review.

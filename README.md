@@ -16,15 +16,13 @@ It works from your records, not a questionnaire. Your assistant reads the files,
 6. **Researches the law** on each topic from official government sources, quoting each source and labeling how confident it is.
 7. **Looks beyond the checklist** for laws specific to your industry, locations, and activities, and for recent changes.
 8. **Checks its own work:** a second pass re-opens every source and confirms it says what the finding claims.
-9. **Writes a report:** the five things to do first, dates for your calendar (also as a file you can import), every finding with its source, who can help with each item (often not a lawyer), questions to bring to a lawyer, and a list of the records it could not reach.
+9. **Writes a report:** the five things to do first, dates for your calendar (also as a calendar file), every finding with its source, who can help with each item (often not a lawyer), questions to bring to a lawyer, and a list of the records it could not reach.
 
 The more it can read, the more it can check. The report's **Information I Could Not Find** section tells you exactly which folders or accounts to give it next. Everything stays in a `legal-checkup/` folder on your computer. Run it again after granting access, in a year, or when something changes, and it picks up where it left off.
 
-## Getting It
+## Where to Find It
 
-**Claude:** add Audit Your Business from the Claude plugin directory. In the Claude apps, turn on code execution and web search.
-
-**Codex and other assistants:** give your assistant this folder and ask it to follow `skills/audit-your-business/SKILL.md`.
+Audit Your Business is listed in the Claude plugin directory. The checklist and instructions live in `skills/audit-your-business/`, so Codex and other assistants that read skill files can use them too.
 
 ## Run It
 
