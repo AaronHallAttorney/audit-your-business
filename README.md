@@ -20,20 +20,11 @@ It works from your records, not a questionnaire. Your assistant reads the files,
 
 The more it can read, the more it can check. The report's **Information I Could Not Find** section tells you exactly which folders or accounts to give it next. Everything stays in a `legal-checkup/` folder on your computer. Run it again after granting access, in a year, or when something changes, and it picks up where it left off.
 
-## Install
+## Getting It
 
-**Claude Code**
+**Claude:** add Audit Your Business from the Claude plugin directory. In the Claude apps, turn on code execution and web search.
 
-```
-/plugin marketplace add AaronHallAttorney/audit-your-business
-/plugin install audit-your-business@audit-your-business
-```
-
-**Claude apps (claude.ai, desktop):** zip the `skills/audit-your-business` folder and upload it as a skill under your Claude settings. Code execution and web search should be on.
-
-**Codex:** copy `skills/audit-your-business` into `~/.agents/skills/`.
-
-**Any other agent:** open this folder in your agent and ask it to follow `skills/audit-your-business/SKILL.md`.
+**Codex and other assistants:** give your assistant this folder and ask it to follow `skills/audit-your-business/SKILL.md`.
 
 ## Run It
 

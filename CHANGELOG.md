@@ -1,8 +1,12 @@
 # Changelog
 
+## 1.0.2 (2026-12-14)
+
+- README: plain-language setup steps in place of command lines, for the plugin directory review.
+
 ## 1.0.1 (2026-12-05)
 
-- Removed the root `AGENTS.md` (the directory review refuses a plugin that ships an agent-instruction file); the README now points other agents to `SKILL.md` directly.
+- Removed a root instruction file the directory review does not accept; the README now points other assistants to the skill file directly.
 
 ## 1.0.0 (2026-11-17)
 
