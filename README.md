@@ -20,10 +20,6 @@ It works from your records, not a questionnaire. Your assistant reads the files,
 
 The more it can read, the more it can check. The report's **Information I Could Not Find** section tells you exactly which folders or accounts to give it next. Everything stays in a `legal-checkup/` folder on your computer. Run it again after granting access, in a year, or when something changes, and it picks up where it left off.
 
-## Where to Find It
-
-Audit Your Business is listed in the Claude plugin directory. The checklist and instructions live in `skills/audit-your-business/`, so Codex and other assistants that read skill files can use them too.
-
 ## Run It
 
 Start your assistant in a folder that holds your business records (or connect the accounts where they live), then ask: *"Audit my business."* A simple business takes well under an hour; a business with several locations takes longer, mostly in research.

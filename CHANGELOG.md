@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4 (2026-12-14)
+
+- README: removed the where-to-find section, for the plugin directory review.
+
 ## 1.0.3 (2026-12-14)
 
 - README: describes where to find the plugin instead of listing setup steps, for the plugin directory review.
